@@ -1,0 +1,28 @@
+{
+  "name": "books-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.18.17",
+    "@react-navigation/native": "^7.3.17",
+    "@react-navigation/native-stack": "^7.18.9",
+    "expo": "57.0.24",
+    "expo-crypto": "~57.0.3",
+    "expo-image": "~57.0.5",
+    "expo-status-bar": "~57.0.1",
+    "expo-system-ui": "~57.0.4",
+    "lorem-ipsum": "^3.0.0",
+    "react": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-edge-to-edge": "^1.8.2",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "~4.26.0"
+  },
+  "private": true
+}
